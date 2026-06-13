@@ -14,7 +14,7 @@
                 
                 <a href="./index.php">
 
-                    <img src="./img/logo.jfif" alt="Logo">
+                    <img src="./img/ato.jfif" alt="ato">
                 </a>
 
             </div>

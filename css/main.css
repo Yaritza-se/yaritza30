@@ -2,7 +2,9 @@
     margin: 0;
     padding: 0;
 }
+
 menu{
+   
     height: 150px; 
    display: flex;
    flex-direction: row;
@@ -17,14 +19,14 @@ menu{
 
 }
 .menu-izquierda img{
-    width: 120%;
-    height: 119px;
-   
-
+    width: 320px;
+    height: 120px;
+    
 }
+
 .menu-derecha{
     width: 75%;
-     background-color: rgb(18, 18, 18);
+     background-color: rgb(15, 15, 15);
       display:flex;
       flex-direction: row;
        align-items: center;
@@ -34,30 +36,115 @@ menu{
 }
 .menu-derecha a{
     text-decoration: none;
-    color: rgb(17, 164, 174);
+    color: rgb(53, 218, 224);
     font-size: 20px;
     padding-left: 20px;
     
 }
 .menu-derecha a:hover {
     transform: scale(1.2);
-    color: rgb(219, 36, 131);
+    color: rgb(241, 69, 195);
+    
     transition: transform 0.5s ease;
 }
+ .card-list {
+background-color: rgba(255,255,255,0.05);
+width: 100%;
+height: auto;
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-around;
+padding: 30px 0 30px 0;
+}
+
+.card-item {
+    width: 27%;
+    margin-bottom: 20px;
+    border-radius: 30px;
+    overflow: hidden;
+
+    background: #101820;
+    border: 1px solid #35dae0;
+    box-shadow: 0 5px 20px rgba(53, 218, 224, 0.2);
+}
+
+.card-item img {
+width: 100%;
+height: 250px;
+object-fit: cover;
+}  
+.card-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(53, 218, 224, 0.4);
+    transition: all 0.3s ease;
+}
+.card-info {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+
+.card-desc {
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-bottom: 10px;
+}
+
+.boton-cta {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    padding-right: 30px;
+}
+.card-cta {
+   background-color: #35dae0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+   color: #101820;
+    text-decoration: none;
+    border: solid 2px rgb(20, 19, 19);
+    border-radius: 30px;
+     font-weight: bold;
+}
+.card-cta:hover { transform: scale(1.05);
+    }
+
 
 
 
    @media (max-width: 768px) {
    menu {
-        background-color:transparent;
+        background-color:black;
         height: 200px;
-        border: #dc5297 solid 5px;
+        border: #53d8f6 solid 5px;
         border-radius: 20px;
 
         display: flex;
         justify-content: space-between;
         align-items: center;
     }
+    body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #1b2a49,
+        #243b55,
+        #141e30
+    );
+    color: white;
+}
 
     .menu-izquierda {
         width: 45%;
@@ -87,7 +174,7 @@ menu{
 }
 
 .menu-container .hamburger-icon span {
-    background-color: rgb(149, 34, 143);
+    background-color: rgb(132, 235, 211);
     width: 100%;
     height:4px;
     display: block;
@@ -111,6 +198,95 @@ menu{
    
     
 }
+.xbox-container {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+}
 
+.xbox-image img {
+    width: 300px;
+    border-radius: 10px;
+}
 
+.xbox-container {
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background: #101820;
+    border: 1px solid #35dae0;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(53,218,224,0.2);
+}
+
+.xbox-image img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.xbox-info {
+    color: white;
+}
+
+.xbox-image img:hover {
+    transform: scale(1.05);
+}
+
+.accordion-item {
+  border: 1px solid #0c0c0c;
+  margin-bottom: 10px;
+}
+
+.accordion-title {
+  padding: 15px;
+  background: #131414;
+  color: rgb(246, 240, 240);
+  cursor: pointer;
+  margin: 0;
+  font-size: 24px; /* Tamaño del título */
+  font-weight: bold;
+}
+
+.accordion-desc {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 15px;
+  margin: 0;
+  font-size: 18px; /* Tamaño del texto */
+  line-height: 1.6;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+}
+
+.tab-active .accordion-desc {
+  max-height: 300px;
+  padding: 15px;
+}
+
+.accordion-item {
+    background: #101820;
+    border: 1px solid #35dae0;
+    color: white;
+}
+.main-accordion-container {
+  width: 80%;
+  max-width: 900px;
+  margin: 50px auto;
+}
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #1b2a49,
+        #243b55,
+        #141e30
+    );
+}
 }
